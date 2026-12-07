@@ -1,6 +1,6 @@
 {
     "rewrites": [
-        { "source": "/api/:path*", "destination": "https://boda-backend-eight.vercel.app/" },
+        { "source": "/api/:path*", "destination": "https://boda-backend-eight.vercel.app/:path*" },
         { "source": "/(.*)", "destination": "/index.html" }
     ]
 }
