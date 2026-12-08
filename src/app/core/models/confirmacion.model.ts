@@ -25,7 +25,8 @@ export const ETIQUETAS_RESTRICCION: Record<Restriccion, string> = {
 /** Lo que el front ENVÍA al back al confirmar */
 export interface ConfirmacionRequest {
     nombre: string;
-    apellido: string;
+    apellidoOGrupo: string;
+    telefono: string;
     asiste: boolean;
 
     // Solo si asiste === true (si no asiste, no se envían)
@@ -33,8 +34,7 @@ export interface ConfirmacionRequest {
     restricciones?: Restriccion[];
     /** Obligatorio solo si restricciones incluye 'alergias' */
     detalleAlergias?: string;
-
-    contacto?: string;
+    
     mensaje?: string;
 
     /** true cuando el invitado aceptó actualizar una confirmación existente */

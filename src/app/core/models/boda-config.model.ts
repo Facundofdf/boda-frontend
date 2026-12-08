@@ -66,6 +66,14 @@ export interface BodaConfig {
         fechaLimite: string;
     };
 
+    recordatorio: {
+        /**
+         * Mensaje de WhatsApp que se envía desde el panel admin.
+         * {nombre} se reemplaza por el nombre de quien confirmó.
+         */
+        mensaje: string;
+    };
+
     cloudinary: {
         cloudName: string;
     };

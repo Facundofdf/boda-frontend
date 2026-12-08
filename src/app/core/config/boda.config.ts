@@ -65,6 +65,12 @@ export const BODA_CONFIG: BodaConfig = {
         fechaLimite: '2027-08-01T00:00:00-03:00',
     },
 
+    recordatorio: {
+        mensaje: '¡Hola {nombre}! Falta una semana para el casamiento de Solange y Santiago. ' +
+        "Te esperamos el viernes 17 de septiembre a las 17hs en Jano's (Direccion). " +
+        '¡Nos vemos!',
+    },
+
     cloudinary: {
         cloudName: 'lopbw8nw',
     },
