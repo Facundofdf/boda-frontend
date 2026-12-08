@@ -66,8 +66,8 @@ export const BODA_CONFIG: BodaConfig = {
     },
 
     recordatorio: {
-        mensaje: '¡Hola {nombre}! Falta una semana para el casamiento de Solange y Santiago. ' +
-        "Te esperamos el viernes 17 de septiembre a las 17hs en Jano's (Direccion). " +
+        mensaje: '¡Hola {nombre}! Falta una semana para el casamiento de {novios}. ' +
+        "Te esperamos el {fecha} a las {hora}hs en {salon} ({direccion}). " +
         '¡Nos vemos!',
     },
 

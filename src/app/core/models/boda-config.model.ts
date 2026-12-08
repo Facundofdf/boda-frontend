@@ -69,7 +69,13 @@ export interface BodaConfig {
     recordatorio: {
         /**
          * Mensaje de WhatsApp que se envía desde el panel admin.
-         * {nombre} se reemplaza por el nombre de quien confirmó.
+         * Marcas disponibles (se reemplazan automaticamente):
+         *   {nombre}    → nombre de quien confirmó
+         *   {novios}    → "Solange y Santiago" (de novios)
+         *   {fecha}     → "viernes 17 de septiembre" (de evento.fecha)
+         *   {hora}      → "17:00" (de evento.fecha)
+         *   {salon}     → "Jano's" (de ceremonia.salon)
+         *   {direccion} → dirección del salón (de ceremonia.direccion)
          */
         mensaje: string;
     };
